@@ -98,6 +98,9 @@ DOMAIN-SUFFIX,cdn.bgm.tv
 DOMAIN-SUFFIX,fanart.tv
 DOMAIN-SUFFIX,assets.fanart.tv
 
+# MP Music
+DOMAIN-SUFFIX,coverartarchive.org
+
 # ==================== 观影 / 记录 / 字幕 ====================
 # Trakt
 DOMAIN-SUFFIX,trakt.tv
